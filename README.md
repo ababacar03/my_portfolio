@@ -48,7 +48,7 @@ Nom : Ababacar Ndiaye
 
 Contact : ababacar.ndiaye0428@gmail.com
 
-Portfolio : https://my-portfolio-tau-fawn-87.vercel.app/
+Portfolio : https://ababacar03.github.io/my_portfolio/
 
 
 
